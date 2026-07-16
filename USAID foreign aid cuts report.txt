@@ -1,0 +1,14 @@
+USAID foreign aid cuts report
+Description
+In 2025, USAID cut foreign aid to many countries across various sectors and projects as part of a major reorganization review conducted. In this project, using the publicly released file of active and terminated initiatives, I investigate the active vs. non-active status, spatial distribution, issuing office, amounts, categories, and sectors.
+We used a geographical classification based on the World Bank's analytical grouping. I classify by vendor type, project type, and subtype.
+Task:
+We progressively cleaned the data, finalized the category (coding in Python, then manually minimizing errors), generated pivot tables, and finally produced the final charts. Then I created a Canva visual report, which my supervisor presented to an audience in May 2025.
+Methods used:
+-data classification
+-aggregation
+-quality control
+Difficulties: inconsistencies in country names, cities listed as countries, and the need for manual categorization of projects to ensure data quality.
+Excel Functions used: SUM, SUMIF, VLOOKUP, INDEX MATCH, pivot tables
+*It was a team effort (especially the categorization task and the generation of charts), but I personally handled the Python coding and created the Canva presentation.
+
